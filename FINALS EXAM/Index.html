@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paul Aaron Buenavides | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="scripts.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container header-flex">
+        <h1 class="logo">Paul Aaron</h1>
+
+        <div class="hamburger" id="hamburger">☰</div>
+
+     <nav>
+    <ul>
+         <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#my-works">My Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="container hero-content">
+        <h2>Visual Artist & Animator</h2>
+        <p>I create illustrations, animations, and 3D artworks.</p>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <img src="png/aaron.jpg" alt="Profile Picture" class="profile-img">
+        <h2>About Me</h2>
+        <p>Hello! My name is Paul Aaron, an artist with a love for creating arts. I specialize in:</p>
+
+        <!-- Skills and Software -->
+        <div class="skills-software">
+            <div class="skills">
+                <h3>Skills</h3>
+                <ul>
+                    <li>2D Illustrations</li>
+                    <li>Photo Editing</li>
+                    <li>2D Animation</li>
+                    <li>3D Animation</li>
+                    <li>3D Modelling</li>
+                </ul>
+            </div>
+
+            <div class="software">
+                <h3>Software</h3>
+                <div class="software-icons">
+                    <img src="png/clipstudio.png" alt="Clip Studio Paint">
+                    <img src="png/photoshop.png" alt="Photoshop">
+                    <img src="png/blender.png" alt="Blender">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS — FULLSCREEN STYLE ARTWORKS -->
+<section id="my-works">
+    <div class="container">
+        <h2>My Works</h2>
+
+        <div class="vertical-gallery">
+            <img src="png/Himejima.png" class="work-img">
+            <img src="png/Frog.png" class="work-img">
+            <img src="png/White Cap.png" class="work-img">
+            <img src="png/Chippy.jpg" class="work-img">
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<footer id="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+
+        <ul class="contact-list">
+            <li><a href="https://facebook.com/paulaaronbuenavides23" target="_blank">Facebook</a></li>
+            <li><a href="mailto:paulaaronbuenavides@gmail.com">Personal Email</a></li>
+            <li><a href="mailto:paulaaron.buenavides@my.jru.edu">JRU Email</a></li>
+        </ul>
+    </div>
+</footer>
+
+
+<!-- MODAL FOR FULL IMAGE VIEW -->
+<div id="imageModal" class="modal">
+    <span id="closeModal">&times;</span>
+    <img id="modalImg" class="modal-content">
+</div>
+
+</body>
+</html>
